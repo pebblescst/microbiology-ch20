@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 20: Diseases of the Eyes, Ears, and Respiratory System - Study Guide</title>
+<style>
+:root {
+  --blue: #1F5C7A;
+  --blue2: #3D7E9E;
+  --amber: #E0A458;
+  --amber-dark: #C2853A;
+  --slate: #5C6B73;
+  --slate-dark: #3D4852;
+  --cream: #F2EDE4;
+  --bg: #F7F5F0;
+  --card: #FFFFFF;
+  --text: #1E2A30;
+  --text-light: #5E6E76;
+  --border: #E1DCD0;
+  --success-bg: #E7EFE9;
+  --success-text: #34543F;
+  --error-bg: #FAEBE5;
+  --error-text: #8C3B22;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --blue: #14405A;
+    --blue2: #2E6B8C;
+    --amber: #EBC07E;
+    --amber-dark: #E0A458;
+    --slate: #8A9AA4;
+    --slate-dark: #5C6B73;
+    --cream: #2A2620;
+    --bg: #16191B;
+    --card: #21262A;
+    --text: #F0ECE4;
+    --text-light: #C2C8CC;
+    --border: #3A4146;
+    --success-bg: #20302A;
+    --success-text: #A9D4B8;
+    --error-bg: #36241D;
+    --error-text: #F0B8A0;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+header {
+  background: var(--blue);
+  color: #fff;
+  padding: 22px 28px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 6px;
+  font-size: 1.7rem;
+  letter-spacing: 0.5px;
+}
+
+header p {
+  margin: 0;
+  color: var(--cream);
+  font-family: Arial, sans-serif;
+  font-size: 0.95rem;
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 10px;
+  background: var(--amber);
+  color: #1E2A30;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  font-size: 0.8rem;
+  padding: 5px 14px;
+  border-radius: 20px;
+  letter-spacing: 0.5px;
+}
+
+.tab-bar {
+  display: flex;
+  flex-wrap: wrap;
+  background: var(--cream);
+  border-bottom: 2px solid var(--amber);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.tab-bar button {
+  flex: 1 1 auto;
+  background: transparent;
+  color: var(--text);
+  border: none;
+  padding: 13px 10px;
+  font-family: Arial, sans-serif;
+  font-size: 0.82rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.tab-bar button:hover {
+  background: rgba(224,164,88,0.18);
+}
+
+.tab-bar button.active {
+  background: var(--amber);
+  color: #fff;
+  border-bottom: 3px solid var(--amber-dark);
+}
+
+.tab-content {
+  display: none;
+  padding: 24px 28px 44px;
+  max-width: 980px;
+  margin: 0 auto;
+  animation: fadeIn 0.25s ease-in;
+}
+
+.tab-content.active { display: block; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+  color: var(--blue);
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 8px;
+  font-size: 1.45rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  h2 { color: var(--blue2); }
+}
+
+h3 {
+  color: var(--slate-dark);
+  font-size: 1.12rem;
+  margin-top: 24px;
+}
+
+@media (prefers-color-scheme: dark) {
+  h3 { color: var(--amber); }
+}
+
+.section-intro {
+  font-size: 0.95rem;
+  color: var(--text-light);
+  line-height: 1.7;
+  margin-bottom: 18px;
+  font-family: Arial, sans-serif;
+}
+
+.stat-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 18px 0;
+}
+
+.stat-card {
+  flex: 1 1 150px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.stat-card .num {
+  font-size: 1.7rem;
+  font-weight: bold;
+  color: var(--blue);
+  font-family: Arial, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  .stat-card .num { color: var(--blue2); }
+}
+
+.stat-card .lbl {
+  font-size: 0.82rem;
+  color: var(--text-light);
+  font-family: Arial, sans-serif;
+  margin-top: 4px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin: 14px 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+}
+
+.card h4 {
+  margin: 0 0 8px;
+  color: var(--blue);
+  font-size: 1.05rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .card h4 { color: var(--blue2); }
+}
+
+.alert {
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin: 16px 0;
+  font-family: Arial, sans-serif;
+  font-size: 0.92rem;
+}
+
+.alert.clinical {
+  background: var(--success-bg);
+  color: var(--success-text);
+  border: 1px solid var(--slate);
+}
+
+.alert.warning {
+  background: var(--error-bg);
+  color: var(--error-text);
+  border: 1px solid var(--amber-dark);
+}
+
+.alert strong:first-child { display: block; margin-bottom: 4px; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.5px; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0;
+  font-family: Arial, sans-serif;
+  font-size: 0.88rem;
+}
+
+th, td {
+  border: 1px solid var(--border);
+  padding: 9px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: var(--blue);
+  color: var(--cream);
+}
+
+tr:nth-child(even) td {
+  background: rgba(224,164,88,0.07);
+}
+
+.accordion {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  margin: 10px 0;
+  overflow: hidden;
+}
+
+.accordion-header {
+  background: var(--card);
+  padding: 12px 18px;
+  cursor: pointer;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  font-size: 0.95rem;
+  color: var(--blue);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+@media (prefers-color-scheme: dark) {
+  .accordion-header { color: var(--blue2); }
+}
+
+.accordion-header:after {
+  content: "+";
+  font-size: 1.2rem;
+  color: var(--slate);
+}
+
+.accordion-header.open:after { content: "\2212"; }
+
+.accordion-body {
+  display: none;
+  padding: 4px 18px 16px;
+  font-family: Arial, sans-serif;
+  font-size: 0.92rem;
+}
+
+.accordion-body.open { display: block; }
+
+ul.detail-list { margin: 8px 0; padding-left: 22px; font-family: Arial, sans-serif; font-size: 0.92rem; }
+ul.detail-list li { margin-bottom: 6px; }
+
+/* ===== Flashcards ===== */
+.flash-controls {
+  font-family: Arial, sans-serif;
+  margin-bottom: 14px;
+}
+
+.flash-controls select {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  font-size: 0.9rem;
+}
+
+.flash-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.flashcard {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  min-height: 110px;
+  padding: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: background 0.15s;
+}
+
+.flashcard:hover { background: rgba(224,164,88,0.10); }
+
+.flashcard .term {
+  font-weight: bold;
+  font-size: 1.0rem;
+  color: var(--blue);
+}
+
+@media (prefers-color-scheme: dark) {
+  .flashcard .term { color: var(--blue2); }
+}
+
+.flashcard .def {
+  display: none;
+  font-size: 0.85rem;
+  color: var(--text-light);
+  line-height: 1.5;
+}
+
+.flashcard.flipped .term { display: none; }
+.flashcard.flipped .def { display: block; }
+.flashcard.flipped { background: rgba(92,107,115,0.10); }
+
+/* ===== Quiz ===== */
+.quiz-q {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin: 14px 0;
+  font-family: Arial, sans-serif;
+}
+
+.quiz-q p.question { font-weight: bold; margin-top: 0; font-size: 0.97rem; }
+
+.quiz-q label {
+  display: block;
+  padding: 8px 10px;
+  margin: 6px 0;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.92rem;
+  border: 1px solid transparent;
+}
+
+.quiz-q label:hover { background: rgba(224,164,88,0.10); }
+
+.quiz-feedback {
+  display: none;
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 0.88rem;
+}
+
+.quiz-feedback.show { display: block; }
+.quiz-feedback.ok { background: var(--success-bg); color: var(--success-text); }
+.quiz-feedback.no { background: var(--error-bg); color: var(--error-text); }
+
+#quiz-score {
+  text-align: center;
+  padding: 16px;
+  font-size: 1.05rem;
+  font-weight: bold;
+  color: var(--blue);
+  display: none;
+  font-family: Arial, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  #quiz-score { color: var(--blue2); }
+}
+
+#submit-quiz {
+  display: block;
+  margin: 18px auto 0;
+  background: var(--slate-dark);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 11px 36px;
+  font-size: 0.95rem;
+  font-family: Arial, sans-serif;
+  cursor: pointer;
+}
+
+#submit-quiz:hover { background: var(--slate); }
+
+.objectives-list { font-family: Arial, sans-serif; font-size: 0.95rem; }
+.objectives-list li { margin-bottom: 8px; }
+
+footer {
+  text-align: center;
+  padding: 16px;
+  font-family: Arial, sans-serif;
+  font-size: 0.8rem;
+  color: var(--text-light);
+  border-top: 1px solid var(--border);
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Microbiology for Surgical Technologists &mdash; 3rd Edition</h1>
+  <p>Rodriguez &bull; Chapter 20: Diseases of the Eyes, Ears, and Respiratory System</p>
+  <span class="badge">CST Board Prep &nbsp;&bull;&nbsp; ATA College</span>
+</header>
+<div class="tab-bar">
+  <button class="active" onclick="showTab('overview',this)">Chapter Overview</button>
+  <button onclick="showTab('eye',this)">Eye Infections</button>
+  <button onclick="showTab('ear',this)">Ear, Nose &amp; Sinus</button>
+  <button onclick="showTab('respbacterial',this)">Respiratory: Bacterial</button>
+  <button onclick="showTab('viralfungal',this)">Respiratory: Viral &amp; Fungal</button>
+  <button onclick="showTab('pneumonia',this)">Pneumonia</button>
+  <button onclick="showTab('terms',this)">Key Terms</button>
+  <button onclick="showTab('quiz',this)">Quiz</button>
+</div>
+
+
+<div id="overview" class="tab-content active">
+  <h2>Chapter Overview &amp; Clinical Significance</h2>
+  <p class="section-intro">Chapter 20 examines infections of the eyes, ears, nose, sinuses, and respiratory system &mdash; organ systems that are in constant contact with the external environment and therefore among the most frequent sites of infection in humans, especially in pediatric populations. The chapter closes with a deep dive into the respiratory system specifically, covering bacterial, viral, and fungal causes of respiratory disease and the many forms of pneumonia.</p>
+
+  <div class="alert clinical">
+    <strong>CST Clinical Significance &mdash; Staffing, Vaccination &amp; Communicable Disease (1 of 2)</strong>
+    There seems to always be a shortage of employees working in different positions in the OR, especially in the fall and winter months, when people start coming down with colds and the flu. Now there is also the risk of COVID-19 infection present year-round. A standard requirement for most hospital employees has been flu vaccination. Currently, healthcare facilities and some other businesses require employees to be vaccinated against COVID-19 as well as HBV and other communicable diseases that are preventable and easily spread.
+  </div>
+
+  <div class="alert warning">
+    <strong>CST Clinical Significance &mdash; Presenteeism, PPE &amp; Self-Care (2 of 2)</strong>
+    Staff members, even in normal times, may not have felt secure in calling in sick when they have had a cold or the flu for fear of repercussions by administrators. During the heights of the pandemic, healthcare workers already stretched too far were torn between personal and family safety and the passion they have always had to help patients with highly transmissible diseases. If you find yourself in this situation, follow the CDC recommendations on how to use appropriate PPE, social distancing, vaccinations, and hygiene measures to minimize your potential for infection so that you remain healthy for yourself and those you care for at work and at home.
+  </div>
+
+  <h3>What This Chapter Covers</h3>
+  <ul class="objectives-list">
+    <li><strong>Diseases of the Eyes, Ears, Nose &amp; Sinuses</strong> &mdash; conjunctivitis (bacterial, viral, non-infectious, and allergic), Stevens-Johnson syndrome, neonatal and chlamydial conjunctivitis, trachoma, otitis externa and media, otomycosis, and sinusitis.</li>
+    <li><strong>The Respiratory System &amp; Bacterial Infections</strong> &mdash; the respiratory microbiome, pharyngitis/strep throat and its sequelae (rheumatic fever, glomerulonephritis), tuberculosis, diphtheria, and pertussis (whooping cough).</li>
+    <li><strong>Viral &amp; Fungal Respiratory Infections</strong> &mdash; the common cold, influenza, COVID-19, histoplasmosis, coccidioidomycosis (Valley Fever), and blastomycosis.</li>
+    <li><strong>Pneumonia</strong> &mdash; pneumococcal, mycoplasmal, Klebsiella, Pseudomonas aeruginosa, and Legionella pneumonia.</li>
+  </ul>
+
+  <h3>Chapter Objectives</h3>
+  <p class="section-intro">By the end of this chapter, you should be able to:</p>
+  <ul class="objectives-list">
+    <li>Define key terms.</li>
+    <li>Describe the most common types of eye and ear infections.</li>
+    <li>Identify the pathogens responsible for infections of the eyes, ears, and respiratory system.</li>
+    <li>Compare and contrast the range of diseases associated with the respiratory system.</li>
+    <li>Discuss preventative measures available for prevention of respiratory diseases.</li>
+    <li>Apply critical thinking skills in relating chapter material to the surgical environment of care or the broader global community.</li>
+  </ul>
+</div>
+
+
+<div id="eye" class="tab-content">
+  <h2>Diseases of the Eye</h2>
+  <p class="section-intro">The surgical specialties covered in this section are ophthalmology and otorhinolaryngology. Infections involving the eyes, ears, nose, and sinuses are common in humans, especially in pediatric populations. Tears contain a natural antimicrobial fluid that keeps the eye relatively free of microorganisms; when infections do occur, coagulase-negative staphylococci are commonly cultured from the eye.</p>
+
+  <h3>Conjunctivitis (&ldquo;Pink Eye&rdquo;)</h3>
+  <p class="section-intro">Conjunctivitis is an inflammation of the conjunctiva that can be caused by bacteria or viruses, or can be non-infectious.</p>
+
+  <div class="card">
+    <h4>Bacterial Conjunctivitis</h4>
+    <p>Bacteria typically seen in conjunctivitis include <em>Staphylococcus aureus</em>, <em>Streptococcus pneumoniae</em>, <em>Haemophilus influenzae</em>, and <em>Pseudomonas aeruginosa</em>. Bacterial conjunctivitis produces a thick white discharge or pus and is treated with antibiotic eye drops or ointments. Sexually transmitted diseases disseminated through the vascular system may also produce remote signs of infection of the eyes in adults.</p>
+  </div>
+
+  <div class="card">
+    <h4>Contact Lens&ndash;Related Infections</h4>
+    <p>Eye infections may occur in contact lens users who leave lenses on the eyes for long periods. <strong>Giant papillary conjunctivitis</strong> produces red bumps on the inner eyelids, itching, tearing, and heavy discharge. Contact wear should be discontinued until the infection is resolved, and a change in contact lens formulation may be required.</p>
+  </div>
+
+  <div class="alert warning">
+    <strong>Pseudomonas aeruginosa &amp; Keratitis</strong>
+    <em>Pseudomonas aeruginosa</em> is often the cause of conjunctivitis, keratitis, and other eye infections that resolve with the patient suffering severe end-effects. These infections are often the result of trauma or postoperative infection after surgery. The lens of the eye can be destroyed due to a corneal ulcer, and as the infection progresses, all tissues of the eye can be destroyed without prompt treatment.
+  </div>
+
+  <h3>Viral &amp; Non-Infectious Conjunctivitis</h3>
+  <div class="card">
+    <h4>Viral Conjunctivitis</h4>
+    <p>Also referred to as pink eye, viral conjunctivitis is highly contagious and caused by airborne viruses, possibly in conjunction with viral upper respiratory infections. Discharge is typically a watery fluid, and antibiotics are ineffective against viruses. Medications to reduce inflammation and vasoconstrictors may be prescribed.</p>
+  </div>
+  <div class="card">
+    <h4>Non-Infectious &amp; Allergic Conjunctivitis</h4>
+    <p>Non-infectious conjunctivitis causes pink eye&ndash;type symptoms of a transient nature and is caused by environmental irritants like smoke and chemicals. Allergic conjunctivitis is a non-infective inflammatory response to seasonal or environmental allergens. Over-the-counter (OTC) eye drops and allergy medications may help reduce symptoms.</p>
+  </div>
+
+  <h3>Stevens-Johnson Syndrome</h3>
+  <p>Stevens-Johnson syndrome is an idiosyncratic, delayed hypersensitivity reaction involving the skin and mucous membranes.</p>
+  <ul class="detail-list">
+    <li>Signs involving the skin include erythema, edema, sloughing, blistering, ulceration, and necrosis.</li>
+    <li>Signs involving structures of the eye include blepharitis, conjunctivitis, and keratitis.</li>
+    <li>Etiology is uncertain &mdash; possibly reactions to drugs, infections, or malignancies, but half of documented cases are idiopathic. There may be a genetic component.</li>
+  </ul>
+
+  <h3>Neonatal &amp; Chlamydial Conjunctivitis, and Trachoma</h3>
+  <div class="alert clinical">
+    <strong>Neonatal Conjunctivitis</strong>
+    Can occur in neonates who have eye patches placed while undergoing phototherapy for neonatal jaundice. Infection may spread to adjoining structures such as the lacrimal glands (<strong>dacryocystitis</strong>) or the eyelids (<strong>blepharitis</strong>). A serious type &mdash; <strong>neonatal gonorrheal ophthalmia</strong>, caused by <em>Neisseria gonorrhoeae</em> &mdash; is acquired as the infant passes through the vagina of a mother who has gonorrhea. Left untreated or delayed, ulcerations of the corneas develop and result in blindness. Targeted antibiotic therapy has replaced former silver nitrate treatments.
+  </div>
+
+  <div class="card">
+    <h4>Chlamydial Conjunctivitis</h4>
+    <p>Caused by <em>Chlamydia trachomatis</em>, acquired by infants as they pass through the birth canal. In adults, it can be caused by exposure to unchlorinated swimming pool water and is treated with antibiotic eye ointments.</p>
+  </div>
+
+  <div class="card">
+    <h4>Trachoma</h4>
+    <p><em>Chlamydia trachomatis</em> also causes trachoma, an infectious disease that results in blindness from scarring on the surface of the eye. Occurs primarily in the arid portions of Asia and Africa, but also seen in the southwestern United States, especially in Native American populations. <strong>Trachoma is the world's leading cause of preventable blindness.</strong></p>
+  </div>
+</div>
+
+
+<div id="ear" class="tab-content">
+  <h2>Diseases of the Ear, Nose &amp; Sinuses</h2>
+  <p class="section-intro">The resident microbial population of the external ear is generally the same as that of other skin, with <em>Streptococcus pneumoniae</em> and <em>Pseudomonas aeruginosa</em> commonly recovered from the external auditory canal. The middle and inner ear are sterile, kept free from bacteria by the barrier of the tympanic membrane; however, pathogens gain access to the middle ear from the pharynx via the eustachian tube.</p>
+
+  <h3>Otitis Externa</h3>
+  <div class="card">
+    <h4>&ldquo;Swimmer's Ear&rdquo;</h4>
+    <p><em>Pseudomonas aeruginosa</em> is the primary cause of otitis externa. The bacteria inhabit the external auditory canal when wet, allowing growth. Children who spend time in the swimming pool during the summer may acquire &ldquo;swimmer's ear.&rdquo; Otitis externa is itchy and painful, but the infection is brief and does not cause complications. The patient is treated with topical antibiotics and drying agents to keep the external canal dry.</p>
+  </div>
+
+  <div class="alert warning">
+    <strong>Malignant External Otitis</strong>
+    A more virulent form of ear infection occurring more commonly in older individuals and those with diabetes. Infection penetrates the mastoid bone, damages cranial nerve VIII (auditory nerve), and is life-threatening. Aggressive antibiotic therapy must be initiated, and surgical intervention may be required to irrigate and debride the bone surrounding the auditory region.
+  </div>
+
+  <h3>Otomycosis (Fungal Otitis Externa)</h3>
+  <p>Fungal organisms cause 10% of external ear infections. Otomycosis may be caused by <em>Aspergillus</em> and <em>Candida</em> and in some cases may invade the middle ear.</p>
+  <ul class="detail-list">
+    <li><em>Aspergillus</em> spores produce gray, black, or yellow dots in the ear canal visible on otoscopy, and under magnification show cotton-like fungal spores.</li>
+    <li><em>Candida</em> fungi will not typically produce visible spots, but will cause a thick, creamy white pus discharge.</li>
+    <li>Middle ear infections are frequently the result of bacterial invasion by <em>Staphylococcus aureus</em>, <em>Streptococcus pneumoniae</em>, <em>Streptococcus pyogenes</em>, <em>Pseudomonas aeruginosa</em>, and <em>Haemophilus influenzae</em>.</li>
+  </ul>
+
+  <h3>Otitis Media</h3>
+  <div class="card">
+    <h4>Infection of the Middle Ear</h4>
+    <p>Otitis media is defined as an infection of the middle ear, usually as a result of infection by viruses or the bacterium <em>S. pneumoniae</em>. The tympanic membrane (eardrum) becomes inflamed; pus compresses it, resulting in pain and fever. If antibiotics are not successful or infections become frequent, a <strong>myringotomy</strong> procedure may be performed and tiny plastic or silicone pressure-equalizer (PE) vent tubes are placed into the eardrum through very small incisions, performed for the relief of pressure and for drainage of pus from the medial side of the tympanic membrane.</p>
+  </div>
+
+  <div class="alert clinical">
+    <strong>Why Otitis Media Is Common in Young Children</strong>
+    Young children develop otitis media because their immune systems are not fully developed and the eustachian tube that connects the middle ear to the throat is smaller and easily obstructed by pus and bacteria. The eustachian tube in young children also has a very slight (10&deg;) slope before connecting to the nasopharynx, making drainage of mucous secretions less efficient than the 35&deg; slope in adults. This allows pooling and growth of bacteria within the middle ear.
+  </div>
+
+  <h3>Sinusitis</h3>
+  <p>Nasal sinuses can become infected with <em>S. pneumoniae</em> and <em>S. pyogenes</em>, a condition known as sinusitis. Mucous membranes that line sinuses become inflamed and develop a heavy discharge of mucus and become blocked. Pressure builds within the cavity and causes pain or headache. Antibiotics are used as treatment; but in more complicated cases, surgical drainage may be required. <strong>Untreated infection can spread to the brain.</strong></p>
+</div>
+
+
+<div id="respbacterial" class="tab-content">
+  <h2>The Respiratory System &amp; Bacterial Infections</h2>
+  <p class="section-intro">The respiratory system is a common site for infection because it is constantly exposed to potential airborne pathogens due to its structure and function. The upper respiratory tract is normally populated with indigenous microflora, but the lower respiratory tract is typically considered cleaner or sterile. Diseases affecting structures of the respiratory system may be viral, bacterial, or fungal and may range from mild to life-threatening.</p>
+
+  <h3>The Respiratory Microbiome</h3>
+  <p>Like the gastrointestinal system, the normal microbiome of the upper respiratory tract contains resident &ldquo;friendly&rdquo; microbes that compete with transient opportunistic pathogens for space and nutritional resources.</p>
+  <table>
+    <tr><th>Category</th><th>Examples</th></tr>
+    <tr><td>Normal respiratory microflora</td><td>Certain species of <em>Staphylococcus</em>, <em>Neisseria</em>, <em>Streptococcus</em>, <em>Haemophilus</em>, and <em>Micrococcus</em>, as well as spirochetes and yeast</td></tr>
+    <tr><td>Bacterial pathogens</td><td><em>Streptococcus pyogenes</em>, <em>Corynebacterium diphtheriae</em>, <em>Neisseria gonorrhoeae</em>, <em>Mycobacterium tuberculosis</em>, <em>Bordetella pertussis</em>, <em>Brucella</em> species, <em>Legionella</em> species, <em>Mycoplasma pneumoniae</em>, <em>Chlamydia</em> species, <em>Pneumocystis carinii</em>, and <em>Histoplasma capsulatum</em></td></tr>
+    <tr><td>Viral pathogens</td><td>Respiratory syncytial virus (RSV), adenovirus, enterovirus, herpesvirus, influenza, parainfluenza, SARS-CoV-2 coronavirus, and rhinoviruses</td></tr>
+  </table>
+
+  <h3>Bacterial Infections of the Upper Respiratory Tract</h3>
+  <p class="section-intro">Infections of the upper respiratory tract include pharyngitis (inflammation of the throat), laryngitis, and tonsillitis. These infections tend to be from either bacterial or viral sources.</p>
+  <ul class="detail-list">
+    <li>Bacterial infections are typically caused by <em>S. pyogenes</em> (group A &beta;-hemolytic streptococci), which is why the term &ldquo;strep throat&rdquo; is used when referring to pharyngitis.</li>
+    <li>The mucous membrane of the sinuses that communicate with the nasal cavity may become infected with <em>Streptococcus pneumoniae</em> or <em>Haemophilus influenzae</em>, resulting in sinusitis.</li>
+    <li><strong>Epiglottitis</strong> is a severe and dangerous infection of the epiglottis caused by <em>H. influenzae</em> that requires immediate treatment and endotracheal tube (ET) intubation due to respiratory obstruction.</li>
+  </ul>
+
+  <div class="alert clinical">
+    <strong>Streptococcal Pharyngitis (&ldquo;Strep Throat&rdquo;)</strong>
+    The primary cause of streptococcal pharyngitis is <em>S. pyogenes</em>. The disease is an acute bacterial infection of the pharynx that results in fever and pain. The tonsils are often involved, with white patches on the surface epithelium. The bacteria can travel to the middle ear, resulting in otitis media. If left untreated, the infection could lead to secondary complications of rheumatic fever or glomerulonephritis. The disease is transmitted from person to person by direct contact, aerosolized droplets, or in saliva.
+  </div>
+
+  <h3>Sequelae of Strep Throat: Rheumatic Fever &amp; Glomerulonephritis</h3>
+  <ul class="detail-list">
+    <li>Rheumatic fever is a sequela of only pharyngeal infections, but glomerulonephritis can follow pharyngeal or skin infections.</li>
+    <li>Acute rheumatic fever can cause permanent damage to the heart valves, resulting in the need for heart valve replacement surgery. Less than 1% of strep throat infections result in rheumatic fever, but recurrences of rheumatic fever are common and may require prolonged or even life-long antibiotic therapy.</li>
+    <li>Acute glomerulonephritis results from the invasion of antigen&ndash;antibody&ndash;complement complexes on the kidney glomeruli.</li>
+  </ul>
+
+  <div class="alert warning">
+    <strong>Diagnosing Strep Throat</strong>
+    A throat swab is taken of the bacteria that cause pharyngitis to identify by laboratory culture, grown on a blood agar plate with use of fluorescent antibody technique, or by demonstrated susceptibility to bacitracin disks. A rapid antigen test is performed by throat swab, then by utilizing an enzyme or acid technique to extract bacterial antigens that can be measured by various laboratory assays. It is common for the rapid antigen detection test to provide a <strong>false-negative</strong> result for findings of S. pyogenes &mdash; standard throat cultures should be performed when a negative rapid antigen detection test result is obtained, to definitively rule out infection.
+  </div>
+
+  <h3>Tuberculosis (TB)</h3>
+  <p>Acute or chronic mycobacterial infection of the pulmonary system by <em>Mycobacterium tuberculosis</em>, a slow-growing Gram-positive bacillus that is highly resistant to environmental stresses.</p>
+  <ul class="detail-list">
+    <li>TB is transmitted by inhaling aerosolized tubercle bacilli, although only a few survive to make it to the deeper bronchioles; the few that do are usually phagocytized by alveolar macrophages.</li>
+    <li>If they survive, they are protected from antibodies by the macrophages because they begin to multiply within them. Macrophages accumulate and form a protective wall in a lesion called a <strong>tubercle</strong> and release toxins contributing to localized inflammation.</li>
+    <li>Tubercle bacilli are dormant at this stage and may become caseous (cheese-like); if the tubercle heals, it calcifies (called <strong>Ghon complexes</strong>) and is visible on chest x-ray.</li>
+    <li>If the tubercle liquefies instead of becoming caseous, it leads to proliferation of the bacilli within an enlarged cavity around the tubercle, and bacilli begin growing outside of the macrophages. Liquid containing the bacilli aerosolizes, making the disease highly transmissible, and bacilli spread from the lungs to the circulatory and lymphatic systems.</li>
+  </ul>
+
+  <h3>Diphtheria</h3>
+  <p>An acute respiratory disease that can cause myocardial and neural tissue damage, caused by <em>Corynebacterium diphtheriae</em>, which produces toxins that lead to systemic infections. Disease is typically transmitted by aerosol droplets, direct contact, or fomites.</p>
+  <ul class="detail-list">
+    <li>Bacteria produce a grayish necrotic exudate called a <strong>pseudomembrane</strong> that covers the larynx, pharynx, and tonsils and may obstruct the airway.</li>
+    <li>Cervical lymph nodes enlarge, giving the victim a &ldquo;bull-neck&rdquo; appearance.</li>
+    <li>Conjunctivitis and severe myocarditis may also develop from diphtheria infections.</li>
+  </ul>
+
+  <h3>Pertussis (&ldquo;Whooping Cough&rdquo;)</h3>
+  <p><em>Bordetella pertussis</em> causes pertussis, commonly called &ldquo;whooping cough&rdquo;; it is highly transmissible and acquired by inhaling infected cough droplets. Pertussis progresses through three stages:</p>
+  <table>
+    <tr><th>Stage</th><th>Description</th></tr>
+    <tr><td>Catarrhal stage</td><td>Begins with cold-like symptoms that progress to a cough</td></tr>
+    <tr><td>Paroxysmal stage</td><td>Frequent, violent coughing attacks that cause the patient to gasp for breath, resulting in the characteristic sound for which the disease is named</td></tr>
+    <tr><td>Convalescent stage</td><td>Resolution of symptoms and disease</td></tr>
+  </table>
+  <p>Infants younger than 1 year may have the characteristic cough but will have respiratory distress requiring hospitalization and may die from the disease.</p>
+
+  <div class="alert clinical">
+    <strong>Pertussis: Complications, Diagnosis &amp; Prevention</strong>
+    Complications during the paroxysmal stage include broken ribs (from violent coughs), inguinal hernia (primarily in males), rectal prolapse, and severe breathing difficulties requiring ventilator support. Otitis media can occur in children as a secondary infection. <em>Bordetella parapertussis</em> causes a milder form of whooping cough (lacks B. pertussis toxins), and <em>Bordetella bronchiseptica</em> is a pathogen of animals causing &ldquo;kennel cough.&rdquo; A specimen for culture is obtained via a polyester, nylon, or rayon swab through the nose into the nasopharyngeal tract (cotton swabs inhibit Bordetella growth); nasopharyngeal aspiration is a more recent diagnostic method. Antibiotic therapy should be initiated even before definitive test confirmation for infants and those with suggestive clinical history. Patients are contagious from symptom onset through the end of the third week after onset of paroxysms. The CDC recommends pregnant females receive the Tdap vaccine during every pregnancy (at 27&ndash;36 weeks gestation) to maximize maternal antibody transfer to the fetus. Outside the US, pertussis remains a leading cause of vaccine-preventable deaths.
+  </div>
+</div>
+
+
+<div id="viralfungal" class="tab-content">
+  <h2>Viral &amp; Fungal Infections of the Respiratory System</h2>
+
+  <h3>The Common Cold</h3>
+  <p class="section-intro">Viruses are responsible for many respiratory tract infections, including one of the most frequent: the common cold. Viruses of the upper respiratory tract trigger a flow of fluid from the nasopharynx that is full of viruses, discharged into the air after a sneeze.</p>
+  <ul class="detail-list">
+    <li>Half of all colds are caused by the rhinovirus, with the other half caused by various other viruses including non-COVID-19 coronaviruses.</li>
+    <li>Rhinovirus has more than 100 serotypes, rendering a vaccine impractical.</li>
+    <li>Colds occur less often with age because the immune system is better prepared, but children tend to have several colds every year.</li>
+    <li>A cold spreads through aerosol droplets containing large quantities of the virus, expelled during sneezing, or by direct contact of infected hands.</li>
+    <li>The virus implants in the nasopharynx by attaching surface molecules firmly to host cell cilia or microvilli.</li>
+  </ul>
+
+  <h3>Influenza</h3>
+  <div class="card">
+    <h4>The &ldquo;Flu&rdquo;</h4>
+    <p>Influenza is a dangerous infection characterized by fever, chills, cough, headache, and muscular pains. Many people are killed every year by influenza, usually those who are immunosuppressed due to age or underlying diseases, such as pneumonia. The virus thrives during the coldest months of the year, primarily because people are indoors.</p>
+  </div>
+  <div class="alert warning">
+    <strong>The 1918 &ldquo;Spanish Flu&rdquo;</strong>
+    500 million people were infected &mdash; one-third of the world's population at that time. The global fatality rate was estimated at 50 million, with approximately 675,000 deaths in the United States.
+  </div>
+
+  <h3>COVID-19</h3>
+  <p>A novel coronavirus designated SARS-CoV-2 is responsible for the respiratory disease COVID-19, named because CO stands for corona, VI for virus, and D for disease, first isolated in 2019. The multiple mutations of the original virus into even more transmissible forms, such as the delta and omicron variants, have contributed to the ongoing progression of the disease, despite the availability of effective vaccines. Known preventative measures &mdash; vaccination, wearing masks, proper hand and cough hygiene, and social distancing when possible &mdash; are simple steps toward protecting everyone at risk.</p>
+
+  <h3>Fungal Infections of the Respiratory System</h3>
+  <p class="section-intro">Fungi produce airborne spores that can be inhaled, and fungal respiratory infections are not uncommon.</p>
+
+  <div class="card">
+    <h4>Histoplasmosis</h4>
+    <p>A fungal disease that closely resembles TB, but <em>Histoplasma capsulatum</em> spreads via lymph and blood to other organs, leaving lesions seen on x-ray. Diffuse lesions have a &ldquo;snowstorm&rdquo; pattern, sometimes mistaken for carcinoma of the lungs. The fungal organism has a yeast-like morphology and thrives within macrophages.</p>
+  </div>
+
+  <div class="card">
+    <h4>Coccidioidomycosis (&ldquo;Valley Fever&rdquo;)</h4>
+    <p>A pulmonary fungal disease caused by <em>Coccidioides immitis</em>, also known as Valley Fever in the American Southwest and northern Mexico, where the soil is ideal for fungal growth. Filaments in soil reproduce through formation of arthrospores and are carried by the wind to new sites. Within tissues, the fungus constructs a thick-walled lesion filled with spores that cause aggressive skin and soft tissue infections.</p>
+  </div>
+
+  <div class="card">
+    <h4>Blastomycosis</h4>
+    <p>Caused by the fungus <em>Blastomyces dermatitidis</em> and seen primarily in the Ohio and Mississippi River valleys and the Great Lakes region. Most infections are relatively asymptomatic, but a few deaths occur each year. The disease is characterized by an infection within the lungs that may spread to the bones, joints, central nervous system, or skin, causing cutaneous ulcers that lead to tissue destruction.</p>
+  </div>
+</div>
+
+
+<div id="pneumonia" class="tab-content">
+  <h2>Pneumonia</h2>
+  <p class="section-intro">Pneumonia is an acute infection of lung tissues and alveolar spaces caused by a variety of pathogens including bacteria, fungi, protozoa, and viruses, and named for the portion of the respiratory tract that they infect (e.g., bronchopneumonia, named for the bronchi and alveoli affected). Pneumonia is often a secondary bacterial infection that results from a primary viral infection, with symptoms including fever, cough, acute chest pain, and respiratory distress.</p>
+
+  <h3>Pneumococcal Pneumonia</h3>
+  <div class="card">
+    <h4>Streptococcus pneumoniae</h4>
+    <p>Bacterial pneumonia is most often caused by <em>Streptococcus pneumoniae</em>, an organism that forms cell pairs with a thick capsule. This type of pneumonia is referred to as pneumococcal pneumonia and involves both the bronchi and the alveoli. Patients may develop <strong>pleurisy</strong> (inflammation of the pleurae) with stabbing chest pains. Pneumococcal pneumonia can also lead to empyema, pericarditis, and respiratory failure.</p>
+  </div>
+
+  <div class="alert clinical">
+    <strong>The Inflammatory Response &amp; Recovery</strong>
+    The inflammatory response produces the clinical symptoms of pneumococcal pneumonia. When the chest region is x-rayed or tapped, it looks and sounds like a solid organ &mdash; classic signs of labored breathing are due to this fluid accumulation. Because the bacterial cell wall is surrounded by a thick polysaccharide capsule, it is highly resistant to phagocytosis, and the pneumococci continue to rapidly multiply and may enter the chest wall lymph nodes or vascular system. Infection with <em>S. pneumoniae</em> does not typically cause permanent damage of the lung &mdash; a distinguishing feature, as other types of bacterial pneumonia often damage lungs. The spleen plays an important role in recovery, serving as a filter that removes pneumococci from the bloodstream, allowing splenic macrophages to process pneumococcal antigens; the next physiologic response is a signal to splenic lymphocytes to produce antibodies.
+  </div>
+
+  <h3>Mycoplasmal Pneumonia (&ldquo;Walking Pneumonia&rdquo;)</h3>
+  <p>Caused by <em>Mycoplasma pneumoniae</em>, an organism that does not have a cell wall and therefore does not grow under the same conditions as other pneumonia-causing bacterial species; it is frequently misidentified as viral. This type of pneumonia is commonly seen in young adults and children and is often called &ldquo;walking pneumonia&rdquo; because symptoms are mild.</p>
+
+  <h3>Klebsiella Pneumonia</h3>
+  <p class="section-intro"><em>Klebsiella pneumoniae</em> is the cause of numerous bacterial pneumonias, both healthcare-associated and community-acquired.</p>
+  <ul class="detail-list">
+    <li>Tends to affect those with a comorbid disease such as diabetes, alcohol use disorder, or chronic pulmonary disease, and rarely affects healthy individuals.</li>
+    <li>Causes hemorrhagic necrotizing consolidation of the lungs, also called lobar pneumonia.</li>
+    <li>Bacterial cells cause destruction of alveoli and abscess formation in the lung, producing sputum that is thick and red in appearance due to the presence of blood &mdash; commonly referred to as &ldquo;currant jelly&rdquo; sputum because of its dark red color.</li>
+  </ul>
+
+  <div class="alert warning">
+    <strong>Klebsiella Pneumonia: Severity &amp; Resistance</strong>
+    Bacterial cells are surrounded by a gelatinous capsule that inhibits phagocytosis; if not aggressively treated, infection is often fatal. Chest x-rays show lung abscesses in advanced cases, and pus may surround the lung &mdash; a condition called <strong>empyema</strong> &mdash; which irritates lung tissue and causes the formation of scar tissue. Individuals with an alcohol use disorder are at risk for K. pneumoniae and constitute <strong>65%</strong> of people affected by this disease. Mortality rates may be as high as <strong>50%</strong>, and may be <strong>100%</strong> in those who also develop bacteremia. K. pneumoniae is highly resistant to antibiotics.
+  </div>
+
+  <h3>Pseudomonas aeruginosa Pneumonia &amp; Cystic Fibrosis</h3>
+  <p class="section-intro">Infections caused by <em>P. aeruginosa</em> most often occur in patients who already have a debilitating condition such as a pulmonary disease or congestive heart failure.</p>
+  <ul class="detail-list">
+    <li><strong>Cystic fibrosis</strong>, a generalized hereditary disorder that causes accumulation of thick and tenacious mucus, places individuals at higher risk for P. aeruginosa infection.</li>
+    <li>Cells colonize the respiratory tract, first as an inflammatory response with reduction in pulmonary function.</li>
+    <li>Once established in the tissues, the bacterial cells are almost impossible to eliminate, as cells form a <strong>biofilm</strong>, creating microcolonies within the bronchi, making patients with cystic fibrosis prone to pneumonia and <strong>tracheobronchitis</strong> (inflammation of the trachea and bronchi). This complicates the disease and contributes to its high mortality rate.</li>
+  </ul>
+
+  <h3>Legionellosis</h3>
+  <p>Acute bacterial pneumonia caused by infection with <em>Legionella</em> species, especially <em>Legionella pneumophila</em>. <strong>Legionnaire's disease</strong> is a pulmonary form of legionellosis, named for an outbreak at an American Legion convention in Philadelphia in 1976. The aerobic Gram-negative bacillus that caused the outbreak was unknown at the time, and the outbreak was initially attributed to a virus.</p>
+  <div class="alert clinical">
+    <strong>Where Legionella Is Found</strong>
+    The organism has been isolated in showerheads, sink faucets, hot tubs, hot water tanks and heaters, decorative fountains, central air-cooling systems, and complex building plumbing systems. Legionella have been found in hospital water lines, prompting hospital facilities engineers to control the water temperature of hot water lines to prevent bacterial contamination. Water kept or used at cooler temperatures should be routinely tested.
+  </div>
+</div>
+
+
+<div id="terms" class="tab-content">
+  <h2>Key Terms</h2>
+  <p class="section-intro">Click any card to reveal its definition. Use the filter to focus on a specific category of terms.</p>
+  <div class="flash-controls">
+    <label for="cat-filter">Filter by category: </label>
+    <select id="cat-filter" onchange="filterCards()">
+      <option value="all">All Terms (42)</option>
+      <option value="Ear/Nose/Sinus">Ear/Nose/Sinus</option><option value="Eye Infections">Eye Infections</option><option value="Pneumonia">Pneumonia</option><option value="Respiratory Bacterial">Respiratory Bacterial</option><option value="Viral/Fungal Respiratory">Viral/Fungal Respiratory</option>
+    </select>
+  </div>
+  <div class="flash-grid" id="flash-grid">
+  <div class='flashcard' data-cat="Eye Infections" onclick="this.classList.toggle('flipped')"><div class='term'>Conjunctivitis</div><div class='def'>Inflammation of the conjunctiva ("pink eye") that can be caused by bacteria, viruses, or non-infectious irritants/allergens.</div></div>
+  <div class='flashcard' data-cat="Eye Infections" onclick="this.classList.toggle('flipped')"><div class='term'>Giant Papillary Conjunctivitis</div><div class='def'>An infection in contact lens users producing red bumps on the inner eyelids, itching, tearing, and heavy discharge.</div></div>
+  <div class='flashcard' data-cat="Eye Infections" onclick="this.classList.toggle('flipped')"><div class='term'>Keratitis</div><div class='def'>Inflammation or infection of the cornea, which can be caused by Pseudomonas aeruginosa and lead to corneal ulcer and tissue destruction.</div></div>
+  <div class='flashcard' data-cat="Eye Infections" onclick="this.classList.toggle('flipped')"><div class='term'>Vasoconstrictors</div><div class='def'>Medications that narrow blood vessels, sometimes prescribed to reduce inflammation/redness in viral conjunctivitis.</div></div>
+  <div class='flashcard' data-cat="Eye Infections" onclick="this.classList.toggle('flipped')"><div class='term'>Idiosyncratic</div><div class='def'>Describes a reaction (such as Stevens-Johnson syndrome) that is unpredictable and specific to an individual, not a typical/expected response.</div></div>
+  <div class='flashcard' data-cat="Eye Infections" onclick="this.classList.toggle('flipped')"><div class='term'>Idiopathic</div><div class='def'>Of unknown cause; about half of documented Stevens-Johnson syndrome cases have no identifiable cause.</div></div>
+  <div class='flashcard' data-cat="Eye Infections" onclick="this.classList.toggle('flipped')"><div class='term'>Blepharitis</div><div class='def'>Inflammation or infection of the eyelids, which can occur as a complication of neonatal conjunctivitis or as a sign of Stevens-Johnson syndrome.</div></div>
+  <div class='flashcard' data-cat="Eye Infections" onclick="this.classList.toggle('flipped')"><div class='term'>Dacryocystitis</div><div class='def'>Infection or inflammation of the lacrimal (tear duct) glands, which can result from spread of neonatal conjunctivitis.</div></div>
+  <div class='flashcard' data-cat="Eye Infections" onclick="this.classList.toggle('flipped')"><div class='term'>Neonatal Gonorrheal Ophthalmia</div><div class='def'>A serious conjunctivitis caused by Neisseria gonorrhoeae, acquired as an infant passes through the birth canal of a mother with gonorrhea; can cause corneal ulceration and blindness if untreated.</div></div>
+  <div class='flashcard' data-cat="Eye Infections" onclick="this.classList.toggle('flipped')"><div class='term'>Trachoma</div><div class='def'>An infectious eye disease caused by Chlamydia trachomatis that causes blindness from corneal scarring; the world's leading cause of preventable blindness.</div></div>
+  <div class='flashcard' data-cat="Ear/Nose/Sinus" onclick="this.classList.toggle('flipped')"><div class='term'>Eustachian Tube</div><div class='def'>The tube connecting the middle ear to the throat/nasopharynx; pathogens can travel through it from the pharynx to cause middle ear infections.</div></div>
+  <div class='flashcard' data-cat="Ear/Nose/Sinus" onclick="this.classList.toggle('flipped')"><div class='term'>Otitis Externa</div><div class='def'>Infection of the external auditory canal, often caused by Pseudomonas aeruginosa and associated with prolonged moisture ("swimmer's ear").</div></div>
+  <div class='flashcard' data-cat="Ear/Nose/Sinus" onclick="this.classList.toggle('flipped')"><div class='term'>Malignant External Otitis</div><div class='def'>A severe, life-threatening form of ear infection that penetrates the mastoid bone and can damage cranial nerve VIII, more common in older adults and diabetics.</div></div>
+  <div class='flashcard' data-cat="Ear/Nose/Sinus" onclick="this.classList.toggle('flipped')"><div class='term'>Otomycosis</div><div class='def'>Fungal otitis externa, often caused by Aspergillus or Candida, accounting for about 10% of external ear infections.</div></div>
+  <div class='flashcard' data-cat="Ear/Nose/Sinus" onclick="this.classList.toggle('flipped')"><div class='term'>Otitis Media</div><div class='def'>Infection of the middle ear, usually from viruses or Streptococcus pneumoniae, causing inflammation of the tympanic membrane, pain, and fever.</div></div>
+  <div class='flashcard' data-cat="Ear/Nose/Sinus" onclick="this.classList.toggle('flipped')"><div class='term'>Myringotomy</div><div class='def'>A surgical procedure in which a small incision is made in the eardrum and a pressure-equalizer (PE) tube is placed to relieve pressure and drain pus.</div></div>
+  <div class='flashcard' data-cat="Ear/Nose/Sinus" onclick="this.classList.toggle('flipped')"><div class='term'>Sinusitis</div><div class='def'>Infection/inflammation of the nasal sinuses, often caused by S. pneumoniae or S. pyogenes, that can spread to the brain if untreated.</div></div>
+  <div class='flashcard' data-cat="Respiratory Bacterial" onclick="this.classList.toggle('flipped')"><div class='term'>Pharyngitis</div><div class='def'>Inflammation of the throat (pharynx); when caused by Streptococcus pyogenes, it is known as "strep throat."</div></div>
+  <div class='flashcard' data-cat="Respiratory Bacterial" onclick="this.classList.toggle('flipped')"><div class='term'>Epiglottitis</div><div class='def'>A severe, dangerous infection of the epiglottis caused by Haemophilus influenzae that can obstruct the airway and require emergency intubation.</div></div>
+  <div class='flashcard' data-cat="Respiratory Bacterial" onclick="this.classList.toggle('flipped')"><div class='term'>Rheumatic Fever</div><div class='def'>A sequela of untreated streptococcal pharyngeal infection that can permanently damage heart valves, sometimes requiring valve replacement surgery.</div></div>
+  <div class='flashcard' data-cat="Respiratory Bacterial" onclick="this.classList.toggle('flipped')"><div class='term'>Glomerulonephritis</div><div class='def'>Kidney inflammation resulting from antigen-antibody-complement complexes depositing in the kidney glomeruli; can follow pharyngeal or skin streptococcal infections.</div></div>
+  <div class='flashcard' data-cat="Respiratory Bacterial" onclick="this.classList.toggle('flipped')"><div class='term'>Tubercle</div><div class='def'>A protective walled lesion formed by accumulated macrophages around dormant Mycobacterium tuberculosis bacilli.</div></div>
+  <div class='flashcard' data-cat="Respiratory Bacterial" onclick="this.classList.toggle('flipped')"><div class='term'>Ghon Complex</div><div class='def'>A calcified, healed tubercle visible on chest x-ray, representing a contained, dormant TB infection.</div></div>
+  <div class='flashcard' data-cat="Respiratory Bacterial" onclick="this.classList.toggle('flipped')"><div class='term'>Pseudomembrane</div><div class='def'>A grayish necrotic exudate produced by Corynebacterium diphtheriae that covers the larynx, pharynx, and tonsils and may obstruct the airway.</div></div>
+  <div class='flashcard' data-cat="Respiratory Bacterial" onclick="this.classList.toggle('flipped')"><div class='term'>Catarrhal Stage</div><div class='def'>The first stage of pertussis, beginning with cold-like symptoms that progress to a cough.</div></div>
+  <div class='flashcard' data-cat="Respiratory Bacterial" onclick="this.classList.toggle('flipped')"><div class='term'>Paroxysmal Stage</div><div class='def'>The second stage of pertussis, featuring frequent, violent coughing attacks producing the characteristic "whooping" sound.</div></div>
+  <div class='flashcard' data-cat="Respiratory Bacterial" onclick="this.classList.toggle('flipped')"><div class='term'>Convalescent Stage</div><div class='def'>The third and final stage of pertussis, marked by resolution of symptoms and disease.</div></div>
+  <div class='flashcard' data-cat="Viral/Fungal Respiratory" onclick="this.classList.toggle('flipped')"><div class='term'>Microvilli</div><div class='def'>Tiny, finger-like projections on the surface of host cells (e.g., in the nasopharynx) to which viruses such as rhinovirus can attach to establish infection.</div></div>
+  <div class='flashcard' data-cat="Viral/Fungal Respiratory" onclick="this.classList.toggle('flipped')"><div class='term'>Arthrospores</div><div class='def'>Spore-like fragments formed by fungal filaments (e.g., Coccidioides immitis) in soil, which are carried by wind to infect new hosts.</div></div>
+  <div class='flashcard' data-cat="Viral/Fungal Respiratory" onclick="this.classList.toggle('flipped')"><div class='term'>Histoplasmosis</div><div class='def'>A fungal respiratory disease caused by Histoplasma capsulatum that resembles TB and produces "snowstorm"-pattern lesions on x-ray.</div></div>
+  <div class='flashcard' data-cat="Viral/Fungal Respiratory" onclick="this.classList.toggle('flipped')"><div class='term'>Coccidioidomycosis (Valley Fever)</div><div class='def'>A pulmonary fungal disease caused by Coccidioides immitis, common in the soil of the American Southwest and northern Mexico.</div></div>
+  <div class='flashcard' data-cat="Viral/Fungal Respiratory" onclick="this.classList.toggle('flipped')"><div class='term'>Blastomycosis</div><div class='def'>A fungal respiratory disease caused by Blastomyces dermatitidis, seen primarily in the Ohio/Mississippi River valleys and Great Lakes region, which can spread to bones, joints, CNS, or skin.</div></div>
+  <div class='flashcard' data-cat="Pneumonia" onclick="this.classList.toggle('flipped')"><div class='term'>Alveoli</div><div class='def'>Tiny air sacs in the lungs where gas exchange occurs; sites of infection and destruction in pneumonia.</div></div>
+  <div class='flashcard' data-cat="Pneumonia" onclick="this.classList.toggle('flipped')"><div class='term'>Pleurisy</div><div class='def'>Inflammation of the pleurae (lining of the lungs and chest cavity), causing stabbing chest pains, a complication of pneumococcal pneumonia.</div></div>
+  <div class='flashcard' data-cat="Pneumonia" onclick="this.classList.toggle('flipped')"><div class='term'>Empyema</div><div class='def'>A collection of pus surrounding the lung, which irritates lung tissue and can cause scar tissue formation; a complication of pneumococcal and Klebsiella pneumonia.</div></div>
+  <div class='flashcard' data-cat="Pneumonia" onclick="this.classList.toggle('flipped')"><div class='term'>Pneumococcal Pneumonia</div><div class='def'>Pneumonia caused by Streptococcus pneumoniae, involving both bronchi and alveoli, typically without permanent lung damage.</div></div>
+  <div class='flashcard' data-cat="Pneumonia" onclick="this.classList.toggle('flipped')"><div class='term'>Mycoplasmal Pneumonia ("Walking Pneumonia")</div><div class='def'>A mild form of pneumonia caused by Mycoplasma pneumoniae, an organism lacking a cell wall, common in young adults and children.</div></div>
+  <div class='flashcard' data-cat="Pneumonia" onclick="this.classList.toggle('flipped')"><div class='term'>"Currant Jelly" Sputum</div><div class='def'>Thick, dark red sputum caused by blood, characteristic of Klebsiella pneumoniae infection (lobar pneumonia).</div></div>
+  <div class='flashcard' data-cat="Pneumonia" onclick="this.classList.toggle('flipped')"><div class='term'>Cystic Fibrosis</div><div class='def'>A hereditary disorder causing accumulation of thick, tenacious mucus, which places individuals at higher risk for chronic Pseudomonas aeruginosa lung infection.</div></div>
+  <div class='flashcard' data-cat="Pneumonia" onclick="this.classList.toggle('flipped')"><div class='term'>Biofilm</div><div class='def'>A protective community of bacteria (e.g., Pseudomonas aeruginosa) that forms microcolonies, making infection nearly impossible to eliminate.</div></div>
+  <div class='flashcard' data-cat="Pneumonia" onclick="this.classList.toggle('flipped')"><div class='term'>Tracheobronchitis</div><div class='def'>Inflammation of the trachea and bronchi, common in cystic fibrosis patients colonized with Pseudomonas aeruginosa.</div></div>
+  <div class='flashcard' data-cat="Pneumonia" onclick="this.classList.toggle('flipped')"><div class='term'>Legionnaire's Disease</div><div class='def'>A pulmonary form of legionellosis caused by Legionella pneumophila, named for a 1976 outbreak at an American Legion convention in Philadelphia.</div></div>
+  </div>
+</div>
+
+
+<div id="quiz" class="tab-content">
+  <h2>Chapter 20 Quiz</h2>
+  <p class="section-intro">Answer all 10 questions, then click <strong>Check Answers</strong> to see your score and review feedback for each item.</p>
+  <div class="quiz-q" data-qid="q1">
+  <p class="question">1. Which organism is most often associated with bacterial conjunctivitis that produces a thick white discharge or pus?</p>
+  <label><input type="radio" name="q1" value="0" data-correct="false"> Streptococcus pyogenes</label>
+      <label><input type="radio" name="q1" value="1" data-correct="true"> Staphylococcus aureus</label>
+      <label><input type="radio" name="q1" value="2" data-correct="false"> Mycoplasma pneumoniae</label>
+      <label><input type="radio" name="q1" value="3" data-correct="false"> Bordetella pertussis</label>
+  <div class="quiz-feedback" id="fb-q1"></div>
+</div>
+<div class="quiz-q" data-qid="q2">
+  <p class="question">2. A serious type of neonatal conjunctivitis acquired during vaginal delivery, caused by Neisseria gonorrhoeae, and which can cause corneal ulceration and blindness if untreated, is called:</p>
+  <label><input type="radio" name="q2" value="0" data-correct="false"> Trachoma</label>
+      <label><input type="radio" name="q2" value="1" data-correct="false"> Giant papillary conjunctivitis</label>
+      <label><input type="radio" name="q2" value="2" data-correct="true"> Neonatal gonorrheal ophthalmia</label>
+      <label><input type="radio" name="q2" value="3" data-correct="false"> Chlamydial conjunctivitis</label>
+  <div class="quiz-feedback" id="fb-q2"></div>
+</div>
+<div class="quiz-q" data-qid="q3">
+  <p class="question">3. Which organism is the primary cause of otitis externa ("swimmer's ear")?</p>
+  <label><input type="radio" name="q3" value="0" data-correct="false"> Streptococcus pneumoniae</label>
+      <label><input type="radio" name="q3" value="1" data-correct="true"> Pseudomonas aeruginosa</label>
+      <label><input type="radio" name="q3" value="2" data-correct="false"> Haemophilus influenzae</label>
+      <label><input type="radio" name="q3" value="3" data-correct="false"> Aspergillus</label>
+  <div class="quiz-feedback" id="fb-q3"></div>
+</div>
+<div class="quiz-q" data-qid="q4">
+  <p class="question">4. Why are young children more prone to developing otitis media than adults?</p>
+  <label><input type="radio" name="q4" value="0" data-correct="false"> Their tympanic membranes are thicker</label>
+      <label><input type="radio" name="q4" value="1" data-correct="true"> Their eustachian tubes are smaller with a shallower slope, making drainage less efficient</label>
+      <label><input type="radio" name="q4" value="2" data-correct="false"> Their middle ear is not sterile</label>
+      <label><input type="radio" name="q4" value="3" data-correct="false"> They produce less earwax</label>
+  <div class="quiz-feedback" id="fb-q4"></div>
+</div>
+<div class="quiz-q" data-qid="q5">
+  <p class="question">5. Which bacterium is the primary cause of streptococcal pharyngitis ("strep throat")?</p>
+  <label><input type="radio" name="q5" value="0" data-correct="false"> Streptococcus pneumoniae</label>
+      <label><input type="radio" name="q5" value="1" data-correct="false"> Corynebacterium diphtheriae</label>
+      <label><input type="radio" name="q5" value="2" data-correct="true"> Streptococcus pyogenes</label>
+      <label><input type="radio" name="q5" value="3" data-correct="false"> Mycoplasma pneumoniae</label>
+  <div class="quiz-feedback" id="fb-q5"></div>
+</div>
+<div class="quiz-q" data-qid="q6">
+  <p class="question">6. A calcified, healed tubercle visible on chest x-ray, representing a contained tuberculosis infection, is called a:</p>
+  <label><input type="radio" name="q6" value="0" data-correct="false"> Pseudomembrane</label>
+      <label><input type="radio" name="q6" value="1" data-correct="true"> Ghon complex</label>
+      <label><input type="radio" name="q6" value="2" data-correct="false"> Empyema</label>
+      <label><input type="radio" name="q6" value="3" data-correct="false"> Bull-neck</label>
+  <div class="quiz-feedback" id="fb-q6"></div>
+</div>
+<div class="quiz-q" data-qid="q7">
+  <p class="question">7. Which stage of pertussis (whooping cough) produces the frequent, violent coughing attacks that give the disease its characteristic sound?</p>
+  <label><input type="radio" name="q7" value="0" data-correct="false"> Catarrhal stage</label>
+      <label><input type="radio" name="q7" value="1" data-correct="false"> Convalescent stage</label>
+      <label><input type="radio" name="q7" value="2" data-correct="true"> Paroxysmal stage</label>
+      <label><input type="radio" name="q7" value="3" data-correct="false"> Prodromal stage</label>
+  <div class="quiz-feedback" id="fb-q7"></div>
+</div>
+<div class="quiz-q" data-qid="q8">
+  <p class="question">8. Half of all common colds are caused by which virus, which has more than 100 serotypes?</p>
+  <label><input type="radio" name="q8" value="0" data-correct="false"> Adenovirus</label>
+      <label><input type="radio" name="q8" value="1" data-correct="true"> Rhinovirus</label>
+      <label><input type="radio" name="q8" value="2" data-correct="false"> Respiratory syncytial virus (RSV)</label>
+      <label><input type="radio" name="q8" value="3" data-correct="false"> Parainfluenza virus</label>
+  <div class="quiz-feedback" id="fb-q8"></div>
+</div>
+<div class="quiz-q" data-qid="q9">
+  <p class="question">9. "Currant jelly" sputum, thick and dark red due to the presence of blood, is characteristic of pneumonia caused by:</p>
+  <label><input type="radio" name="q9" value="0" data-correct="false"> Streptococcus pneumoniae</label>
+      <label><input type="radio" name="q9" value="1" data-correct="false"> Mycoplasma pneumoniae</label>
+      <label><input type="radio" name="q9" value="2" data-correct="true"> Klebsiella pneumoniae</label>
+      <label><input type="radio" name="q9" value="3" data-correct="false"> Legionella pneumophila</label>
+  <div class="quiz-feedback" id="fb-q9"></div>
+</div>
+<div class="quiz-q" data-qid="q10">
+  <p class="question">10. Patients with cystic fibrosis are at higher risk for chronic lung infection with which organism, which forms protective biofilms in the bronchi?</p>
+  <label><input type="radio" name="q10" value="0" data-correct="true"> Pseudomonas aeruginosa</label>
+      <label><input type="radio" name="q10" value="1" data-correct="false"> Mycobacterium tuberculosis</label>
+      <label><input type="radio" name="q10" value="2" data-correct="false"> Corynebacterium diphtheriae</label>
+      <label><input type="radio" name="q10" value="3" data-correct="false"> Histoplasma capsulatum</label>
+  <div class="quiz-feedback" id="fb-q10"></div>
+</div>
+  <button id="submit-quiz" onclick="checkQuiz()">Check Answers</button>
+  <div id="quiz-score"></div>
+</div>
+
+
+<footer>
+  Microbiology for Surgical Technologists, 3rd Ed. (Rodriguez) &middot; Chapter 20 Study Guide &middot; ATA College Surgical Technology Program &middot; Pablo Pereira, CST Instructor
+</footer>
+
+<script>
+function showTab(id, btn) {
+  var contents = document.getElementsByClassName('tab-content');
+  for (var i = 0; i < contents.length; i++) {
+    contents[i].classList.remove('active');
+  }
+  var buttons = document.querySelectorAll('.tab-bar button');
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].classList.remove('active');
+  }
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+  window.scrollTo(0, 0);
+}
+
+function filterCards() {
+  var val = document.getElementById('cat-filter').value;
+  var cards = document.getElementsByClassName('flashcard');
+  for (var i = 0; i < cards.length; i++) {
+    if (val === 'all' || cards[i].getAttribute('data-cat') === val) {
+      cards[i].style.display = 'flex';
+    } else {
+      cards[i].style.display = 'none';
+    }
+  }
+}
+
+document.addEventListener('DOMContentLoaded', function () {
+  var headers = document.getElementsByClassName('accordion-header');
+  for (var i = 0; i < headers.length; i++) {
+    headers[i].addEventListener('click', function () {
+      this.classList.toggle('open');
+      var body = this.nextElementSibling;
+      body.classList.toggle('open');
+    });
+  }
+});
+
+function checkQuiz() {
+  var questions = document.querySelectorAll('.quiz-q');
+  var score = 0;
+  for (var i = 0; i < questions.length; i++) {
+    var qid = questions[i].getAttribute('data-qid');
+    var radios = document.getElementsByName(qid);
+    var fb = document.getElementById('fb-' + qid);
+    var selected = null;
+    var correctValue = null;
+    for (var j = 0; j < radios.length; j++) {
+      if (radios[j].getAttribute('data-correct') === 'true') {
+        correctValue = radios[j].value;
+      }
+      if (radios[j].checked) {
+        selected = radios[j];
+      }
+    }
+    fb.className = 'quiz-feedback show';
+    if (selected === null) {
+      fb.classList.add('no');
+      fb.innerHTML = 'No answer selected. The correct answer is option ' + (parseInt(correctValue) + 1) + '.';
+    } else if (selected.getAttribute('data-correct') === 'true') {
+      score++;
+      fb.classList.add('ok');
+      fb.innerHTML = 'Correct!';
+    } else {
+      fb.classList.add('no');
+      fb.innerHTML = 'Incorrect. The correct answer is option ' + (parseInt(correctValue) + 1) + '.';
+    }
+  }
+  var scoreDiv = document.getElementById('quiz-score');
+  scoreDiv.style.display = 'block';
+  scoreDiv.innerHTML = 'Score: ' + score + ' / ' + questions.length;
+}
+</script>
+</body>
+</html>
